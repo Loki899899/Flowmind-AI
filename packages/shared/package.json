@@ -1,0 +1,8 @@
+{
+  "name": "@flowmind/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Canonical TypeScript contracts for FlowMind AI's REST API — shared between apps/web and any future client.",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

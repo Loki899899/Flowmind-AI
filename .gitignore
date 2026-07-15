@@ -1,0 +1,35 @@
+# Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env
+.env
+.env.local
+*.local
+
+# Build
+dist/
+build/
+
+# OS
+.DS_Store
+
+# Docker
+postgres-data/
+redis-data/
+
+# IDE
+.vscode/
+.idea/
